@@ -2936,15 +2936,6 @@
   "/bjwxdxh/:type?": [
     "Misaka13514"
   ],
-  "/bjx/fd/:type": [
-    "hualiong"
-  ],
-  "/bjx/huanbao": [
-    "zsimple"
-  ],
-  "/bjx/gf/:type": [
-    "Sxuet"
-  ],
   "/blizzard/news-cn/:category?": [
     "zhangpeng2k"
   ],
@@ -4800,6 +4791,9 @@
   "/gq/news": [
     "IvanWng97"
   ],
+  "/gq/tw/:category/:subcategory?": [
+    "johan456789"
+  ],
   "/grainoil/:category/:id": [
     "nczitzk"
   ],
@@ -4979,6 +4973,12 @@
   ],
   "/hckrnews/:filter?": [
     "Rjnishant530"
+  ],
+  "/hdmuseum/news/:type": [
+    "magazian"
+  ],
+  "/hdmuseum/exhibition/:type": [
+    "magazian"
   ],
   "/hebeimuseum/list/:type?": [
     "magazian"
@@ -6883,6 +6883,9 @@
   "/oo-software/changelog/:id": [
     "nczitzk"
   ],
+  "/openclaw/releases": [
+    "xbot"
+  ],
   "/openrice/:lang/hongkong/voting/top/:categoryKey": [
     "after9"
   ],
@@ -8429,6 +8432,9 @@
   "/tenant-shop/chintai/:pref?/:type?": [
     "pseudoyu"
   ],
+  "/tencent/hunyuan/research/:lang?": [
+    "ljh12138164"
+  ],
   "/tencent/pvp/newsindex/:type": [
     "Jeason0228",
     "HenryQW"
@@ -8963,6 +8969,9 @@
   ],
   "/vice/topic/:topic/:language?": [
     "K33k0"
+  ],
+  "/videogameschronicle/latest": [
+    "ljh12138164"
   ],
   "/vimeo/user/:username/:cat?": [
     "MisteryMonster"
@@ -10201,6 +10210,15 @@
   ],
   "/bjnews/column/:column": [
     "dzx-dzx"
+  ],
+  "/bjx/fd/:type": [
+    "hualiong"
+  ],
+  "/bjx/huanbao": [
+    "zsimple"
+  ],
+  "/bjx/gf/:type": [
+    "Sxuet"
   ],
   "/bloomberg/authors/:id/:slug/:source?": [
     "josh",

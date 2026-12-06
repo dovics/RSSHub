@@ -14016,20 +14016,6 @@
       }
     ]
   },
-  "bjx.com.cn": {
-    "_name": "北极星电力网",
-    "huanbao": [
-      {
-        "title": "环保要闻",
-        "docs": "https://docs.rsshub.app/routes/bjx",
-        "source": [
-          "/yw",
-          "/"
-        ],
-        "target": "/bjx/huanbao"
-      }
-    ]
-  },
   "blizzard.cn": {
     "_name": "Blizzard",
     "ow": [
@@ -24168,6 +24154,19 @@
       }
     ]
   },
+  "gq.com.tw": {
+    "_name": "GQ",
+    "www": [
+      {
+        "title": "台灣",
+        "docs": "https://docs.rsshub.app/routes/gq",
+        "source": [
+          "/:category/:subcategory"
+        ],
+        "target": "/gq/tw/:category/:subcategory?"
+      }
+    ]
+  },
   "grainoil.com.cn": {
     "_name": "国家粮油信息中心",
     "load": [
@@ -25312,6 +25311,27 @@
           "/"
         ],
         "target": "/hckrnews/"
+      }
+    ]
+  },
+  "hdmuseum.cn": {
+    "_name": "Handan Museum",
+    "www": [
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/hdmuseum",
+        "source": [
+          "/about/news/:type"
+        ],
+        "target": "/hdmuseum/news/:type"
+      },
+      {
+        "title": "Exhibition",
+        "docs": "https://docs.rsshub.app/routes/hdmuseum",
+        "source": [
+          "/exhibition/:type"
+        ],
+        "target": "/hdmuseum/exhibition/:type"
       }
     ]
   },
@@ -38879,6 +38899,19 @@
       }
     ]
   },
+  "openclaw.ai": {
+    "_name": "OpenClaw",
+    "docs": [
+      {
+        "title": "Release Notes",
+        "docs": "https://docs.rsshub.app/routes/openclaw",
+        "source": [
+          "/releases"
+        ],
+        "target": "/openclaw/releases"
+      }
+    ]
+  },
   "ornl.gov": {
     "_name": "Oak Ridge National Laboratory",
     "www": [
@@ -48611,6 +48644,17 @@
   },
   "tencent.com": {
     "_name": "腾讯",
+    "hunyuan": [
+      {
+        "title": "Hunyuan Research",
+        "docs": "https://docs.rsshub.app/routes/tencent",
+        "source": [
+          "/research",
+          "/blog"
+        ],
+        "target": "/tencent/hunyuan/research"
+      }
+    ],
     "cloud": [
       {
         "title": "开发者社区专栏",
@@ -50540,6 +50584,20 @@
           "/:language/tag/:topic"
         ],
         "target": "/vice/topic/:topic/:language"
+      }
+    ]
+  },
+  "videogameschronicle.com": {
+    "_name": "VGC (Video Games Chronicle)",
+    "www": [
+      {
+        "title": "Latest articles",
+        "docs": "https://docs.rsshub.app/routes/videogameschronicle",
+        "source": [
+          "/",
+          "/feed/"
+        ],
+        "target": "/videogameschronicle/latest"
       }
     ]
   },
@@ -53704,6 +53762,20 @@
           "/column/:column"
         ],
         "target": "/bjnews/column/:column"
+      }
+    ]
+  },
+  "bjx.com.cn": {
+    "_name": "北极星电力网",
+    "huanbao": [
+      {
+        "title": "环保要闻",
+        "docs": "https://docs.rsshub.app/routes/bjx",
+        "source": [
+          "/yw",
+          "/"
+        ],
+        "target": "/bjx/huanbao"
       }
     ]
   },
